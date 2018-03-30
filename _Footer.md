@@ -1,0 +1,1 @@
+[What is Genoverse?](https://github.com/PierBJX/Genoverse-C3PO/wiki/1.-What-is-Genoverse-2.0%3F) | [How Genoverse 2.0 works?](https://github.com/PierBJX/Genoverse-C3PO/wiki/2.-How-Genoverse-2.0-works%3F) | [How to navigate in Genoverse 2.0](https://github.com/PierBJX/Genoverse-C3PO/wiki/3.-How-to-navigate)
