@@ -1,4 +1,4 @@
-# What is Genoverse 2.0?
+
 Genoverse 2.0 is a customizable, back-end independent JavaScript and HTML5 based genome browser which allows the user to explore data interactively. It is based in Genoverse, a genome browser created in the early 2010s and developed by Eugene Bragin, a former student of the MSc in Applied Bioinformatics in Cranfield University, with the Wellcome Sanger Institute, original creators of Ensembl.
 
 ## Brief Overview
