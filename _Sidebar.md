@@ -1,6 +1,6 @@
 
 1. Genoverse 2.0?
-   1. Overview
+   1. [Overview](https://github.com/PierBJX/Genoverse-C3PO/wiki/1.-What-is-Genoverse-2.0%3F#brief-overview)
 1. How it works?
    1. Genome browser
 1. How to navigate
