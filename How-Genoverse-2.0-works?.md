@@ -1,0 +1,2 @@
+## How the genome browser works?
+Genoverse 2.0 browser deploys itself automatically from the instance properties and configuration provided. At first, Genoverse tracks make initial AJAX data requests for the current coordinates in the genome, as well as left and right buffers, in order to make the data ready for smooth scrolling and zooming operations. 
