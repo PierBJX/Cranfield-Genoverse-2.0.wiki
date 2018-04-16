@@ -1,14 +1,8 @@
-
-1. Genoverse 2.0?
-   1. [Overview](https://github.com/PierBJX/Genoverse-C3PO/wiki/1.-What-is-Genoverse-2.0%3F#brief-overview)
-1. How it works?
-   1. Genome browser
-1. How to navigate
-   1. Welcome page
-       1. How to sign in
-       1. Additional features
-   1. Instance page
-   1. Genome browser page
-       1. Search by gene or position
-       1. Resize, move, add and remove tracks
-       1. View details
+### Index:
+1. **[What is Cranfield Genoverse 2.0? A quick overview:](https://github.com/PierBJX/Genoverse-C3PO/wiki/1.-What-is-Genoverse-2.0%3F-A-quick-overview)**
+   1. [Introduction:](https://github.com/PierBJX/Genoverse-C3PO/wiki/1.-What-is-Genoverse-2.0%3F-A-quick-overview#introduction)
+   1. [Structure:](https://github.com/PierBJX/Genoverse-C3PO/wiki/1.-What-is-Genoverse-2.0%3F-A-quick-overview#structure)
+      1. [Sign in:](https://github.com/PierBJX/Genoverse-C3PO/wiki/1.-What-is-Genoverse-2.0%3F-A-quick-overview#a-sign-in)
+      1. [Tracks:](https://github.com/PierBJX/Genoverse-C3PO/wiki/1.-What-is-Genoverse-2.0%3F-A-quick-overview#b-tracks)
+      1. [Plugins](https://github.com/PierBJX/Genoverse-C3PO/wiki/1.-What-is-Genoverse-2.0%3F-A-quick-overview#c-plugins)
+   1. [References](https://github.com/PierBJX/Genoverse-C3PO/wiki/1.-What-is-Genoverse-2.0%3F-A-quick-overview#references)
