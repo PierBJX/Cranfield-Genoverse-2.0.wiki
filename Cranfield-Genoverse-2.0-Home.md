@@ -4,7 +4,7 @@ This wiki is divided into three different sections:
 1. **How to navigate Cranfield Genoverse 2.0? User guide** This section is the user guide of the program, which means that is where all the instructions of how to use the program are explained in total detail.
 1. **How Cranfield Genoverse 2.0 works? Technical documentation** This last section is to explain all the functions and scripts that make this project possible.
 
-Here there is a detailed index of the wiki:
+A detailed index of the wiki is the described hereafter:
 
 Index:
 1. What is Genoverse 2.0?
