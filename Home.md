@@ -1,19 +1,19 @@
 ### Welcome to the Cranfield Genoverse 2.0 wiki!
 This wiki is divided into three different sections: 
-1. **What is Cranfield Genoverse 2.0? A quick overview:** Here it is explained what is this project and there is a description of the overall structure of the program (Sign in, tracks, plugins).
+1. **[What is Cranfield Genoverse 2.0? A quick overview:](https://github.com/PierBJX/Genoverse-C3PO/wiki/1.-What-is-Genoverse-2.0%3F-A-quick-overview)** Here it is explained what is this project and there is a description of the overall structure of the program.
 1. **How to navigate Cranfield Genoverse 2.0? User guide** This section is the user guide of the program, which means that is where all the instructions of how to use the program are explained in total detail.
 1. **How Cranfield Genoverse 2.0 works? Technical documentation** This last section is to explain all the functions and scripts that make this project possible.
 
 A detailed index of the wiki is the described down below:
 
-Index:
-1. What is Genoverse 2.0?
-   1. Introduction
-   1. Structure
-      1. Sign in
-      1. Tracks
-      1. Plugins
-   1. References
+### Index:
+1. **[What is Cranfield Genoverse 2.0? A quick overview:](https://github.com/PierBJX/Genoverse-C3PO/wiki/1.-What-is-Genoverse-2.0%3F-A-quick-overview)**
+   1. [Introduction:](https://github.com/PierBJX/Genoverse-C3PO/wiki/1.-What-is-Genoverse-2.0%3F-A-quick-overview#introduction)
+   1. [Structure:](https://github.com/PierBJX/Genoverse-C3PO/wiki/1.-What-is-Genoverse-2.0%3F-A-quick-overview#structure)
+      1. [Sign in:](https://github.com/PierBJX/Genoverse-C3PO/wiki/1.-What-is-Genoverse-2.0%3F-A-quick-overview#a-sign-in)
+      1. [Tracks:](https://github.com/PierBJX/Genoverse-C3PO/wiki/1.-What-is-Genoverse-2.0%3F-A-quick-overview#b-tracks)
+      1. [Plugins](https://github.com/PierBJX/Genoverse-C3PO/wiki/1.-What-is-Genoverse-2.0%3F-A-quick-overview#c-plugins)
+   1. [References](https://github.com/PierBJX/Genoverse-C3PO/wiki/1.-What-is-Genoverse-2.0%3F-A-quick-overview#references)
 1. How Genoverse 2.0 works?
    1. How the genome browser works?
 1. How to navigate
