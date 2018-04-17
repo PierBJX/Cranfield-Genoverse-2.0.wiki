@@ -1,1 +1,1 @@
-[What is Cranfield Genoverse 2.0? A quick overview](https://github.com/PierBJX/Genoverse-C3PO/wiki/1.-What-is-Genoverse-2.0%3F-A-quick-overview) | 
+[What is Cranfield Genoverse 2.0? A quick overview](https://github.com/PierBJX/Genoverse-C3PO/wiki/1.-What-is-Genoverse-2.0%3F-A-quick-overview) | [How to navigate Cranfield Genoverse 2.0? User guide](https://github.com/PierBJX/Genoverse-C3PO/wiki/2.-How-to-navigate-Cranfield-Genoverse-2.0%3F-User-guide) |
