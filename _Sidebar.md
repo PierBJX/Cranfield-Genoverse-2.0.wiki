@@ -12,3 +12,4 @@
    1. [Login page](https://github.com/PierBJX/Genoverse-C3PO/wiki/2.-How-to-navigate-Cranfield-Genoverse-2.0%3F-User-guide#login-page)
    1. [Instance page](https://github.com/PierBJX/Genoverse-C3PO/wiki/2.-How-to-navigate-Cranfield-Genoverse-2.0%3F-User-guide#instance-page)
    1. [Genome browser page](https://github.com/PierBJX/Genoverse-C3PO/wiki/2.-How-to-navigate-Cranfield-Genoverse-2.0%3F-User-guide#genome-browser-page)
+   1. [File requisites](https://github.com/PierBJX/Genoverse-C3PO/wiki/2.-How-to-navigate-Cranfield-Genoverse-2.0%3F-User-guide#file-requisites)
