@@ -2,7 +2,6 @@
 This wiki is divided into three different sections: 
 1. **[What is Cranfield Genoverse 2.0? A quick overview:](https://github.com/PierBJX/Cranfield-Genoverse-2.0/wiki/1.-What-is-Genoverse-2.0%3F-A-quick-overview)** Here it is explained what is this project and there is a description of the overall structure of the program.
 1. **[How to navigate Cranfield Genoverse 2.0? User guide:](https://github.com/PierBJX/Cranfield-Genoverse-2.0/wiki/2.-How-to-navigate-Cranfield-Genoverse-2.0%3F-User-guide)** This section is the user guide of the program, which means that is where all the instructions of how to use the program are explained in total detail.
-1. **How Cranfield Genoverse 2.0 works? Technical documentation** This last section is to explain all the functions and scripts that make this project possible.
 
 A detailed index of the wiki is the described down below:
 
